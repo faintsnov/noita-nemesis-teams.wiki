@@ -8,4 +8,4 @@ or just download this repository if you are not a Steam member.
 ![image](https://user-images.githubusercontent.com/103983473/171526688-35f4f466-388a-4c95-8ae7-3ab0e1e1a60d.png)
 
 4. (Option) Install nemesis-fix ([workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2810234824)) ([github](https://github.com/faintsnov/noita-nemesis-fix)), that fix a crash and some issue.
-nemesis-fix 
+

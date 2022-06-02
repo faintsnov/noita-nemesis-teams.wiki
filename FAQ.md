@@ -2,6 +2,15 @@
 
 See [here](https://github.com/faintsnov/noita-nemesis-teams/wiki/Installation)
 
+## So, what's team do?
+
+Avoids Nemesis Avilities if you are same team.
+
+Enemy will not send to your team member.
+
+All survivors belong to the same team, that team wins.
+
+
 ## I downloaded this repository and put it in the mod folder, but it does not work!
 
 Make sure the MOD folder is named "noita-nemesis-teams" and not "noita-nemesis-teams-main" or similar.

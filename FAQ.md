@@ -4,7 +4,7 @@ See [here](https://github.com/faintsnov/noita-nemesis-teams/wiki/Installation)
 
 ## I downloaded this repository and put it in the mod folder, but it does not work!
 
-Make sure the MOD folder is named "noita-nemesis-teams" and not "noita-nemesis-teams-main" or similar.
+Make sure the MOD folder is named "noita-nemesis-teams" and not "noita-nemesis-teams-main".
 
 
 ## So, what's team do?
